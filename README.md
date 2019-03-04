@@ -1,9 +1,13 @@
 # OpenCV车牌识别测试版
 
 #### 介绍
-{**以下是码云平台说明，您可以替换此简介**
-码云是开源中国推出的基于 Git 的代码托管平台（同时支持 SVN）。专为开发者提供稳定、高效、安全的云端软件开发协作平台
-无论是个人、团队、或是企业，都能够用码云实现代码托管、项目管理、协作开发。企业项目请看 [https://gitee.com/enterprises](https://gitee.com/enterprises)}
+![原图片](https://images.gitee.com/uploads/images/2019/0304/232109_c1dfd30f_1199334.jpeg "car6.jpg")
+![车牌定位](https://images.gitee.com/uploads/images/2019/0304/232154_026c6df6_1199334.png "QQ截图20190304231540.png")
+![透视变换](https://images.gitee.com/uploads/images/2019/0304/232214_5af8bde2_1199334.png "QQ截图20190304231644.png")
+![文字定位](https://images.gitee.com/uploads/images/2019/0304/232249_0d18378d_1199334.png "QQ截图20190304231657.png")
+文字定位以后进行模板匹配即可得出车牌号
+![输入图片说明](https://images.gitee.com/uploads/images/2019/0304/232343_2f366aa7_1199334.png "QQ截图20190304231723.png")
+
 
 #### 软件架构
 软件架构说明
@@ -11,9 +15,10 @@
 
 #### 安装教程
 
-1. xxxx
-2. xxxx
-3. xxxx
+1. 安装opencv 2.4.13
+2. 下载CMake生成对应编译器的dll
+3. 配置环境变量以及opencv头文件以及lib目录
+
 
 #### 使用说明
 
