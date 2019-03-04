@@ -2,15 +2,15 @@
 
 #### 介绍
 
-1.原图片
+1. 原图片
 ![原图片](https://images.gitee.com/uploads/images/2019/0304/232109_c1dfd30f_1199334.jpeg "car6.jpg")
-2.车牌定位
+2. 车牌定位
 ![车牌定位](https://images.gitee.com/uploads/images/2019/0304/232154_026c6df6_1199334.png "QQ截图20190304231540.png")
-3.透视变换
+3. 透视变换
 ![透视变换](https://images.gitee.com/uploads/images/2019/0304/232214_5af8bde2_1199334.png "QQ截图20190304231644.png")
-4.文字定位
+4. 文字定位
 ![文字定位](https://images.gitee.com/uploads/images/2019/0304/232249_0d18378d_1199334.png "QQ截图20190304231657.png")
-5.文字定位以后进行模板匹配即可得出车牌号
+5. 文字定位以后进行模板匹配即可得出车牌号
 ![输入图片说明](https://images.gitee.com/uploads/images/2019/0304/232343_2f366aa7_1199334.png "QQ截图20190304231723.png")
 
 
